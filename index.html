@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoWatch | Live Market</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><i class="fab fa-bitcoin"></i> Crypto<span>Watch</span></div>
+        <div class="search-container">
+            <i class="fas fa-search"></i>
+            <input type="text" id="coin-search" placeholder="Search for a coin...">
+        </div>
+    </header>
+
+    <div class="container">
+        <table class="crypto-table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Coin</th>
+                    <th>Symbol</th>
+                    <th>Price</th>
+                    <th>24h Change</th>
+                    <th>Market Cap</th>
+                </tr>
+            </thead>
+            <tbody id="crypto-body">
+                </tbody>
+        </table>
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Fetching Live Market Data...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
